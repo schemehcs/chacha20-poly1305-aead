@@ -1,0 +1,8 @@
+[package]
+name = "chacha20-poly1305-aead"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+chacha20 = { git = "https://github.com/schemehcs/chacha20.git" }
+poly1305 = { git = "https://github.com/schemehcs/poly1305.git" } 
